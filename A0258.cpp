@@ -1,13 +1,8 @@
-#include<iostream>
+#include<bits/stdc++.h>
 using namespace std;
-//string a;
-char a[1001];
-int b=0;
+string a;
 int main(){
-    cin.getline(a,1001);
-    while(a[b]!='\0') {
-        b++;
-    }
-    cout<<b;
+    getline(cin,a);
+    cout<<a.size();
     return 0;
 }
